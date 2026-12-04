@@ -1,0 +1,1 @@
+exports.handler = async () => ({ statusCode: 200, headers: {'Content-Type':'application/json','Cache-Control':'no-store'}, body: JSON.stringify({stripe: /^sk_test_/.test(process.env.STRIPE_TEST_KEY || ''), ai:false}) });
