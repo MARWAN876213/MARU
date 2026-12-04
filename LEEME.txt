@@ -1,0 +1,13 @@
+NØVAK — Stripe Checkout exclusivamente de prueba
+
+Proyecto adaptado al sitio https://silver-kataifi-ecd2d1.netlify.app/.
+No se aceptan claves reales, no hay pedidos reales ni recogida de datos reales.
+El tutor o adulto responsable debe gestionar las cuentas comerciales.
+
+1. Extraer el ZIP. Para publicar funciones de servidor, utilizar Netlify CLI o un repositorio Git conectado al proyecto existente, no solo arrastrar public/ al navegador.
+2. En la configuración del proyecto existente de Netlify, añadir la variable de entorno STRIPE_TEST_KEY, con una clave secreta de prueba del entorno Stripe conectado. Debe estar disponible para Functions. Nunca incluir la clave en el HTML, repositorio ni chat.
+3. Con Netlify CLI, desde la carpeta extraída, ejecutar npx netlify-cli login, npx netlify-cli link (seleccionar el sitio silver-kataifi-ecd2d1), y npx netlify-cli deploy --prod. Alternativamente, conectar un repositorio que contenga estos archivos y publicar desde Netlify.
+4. Añadir un producto original al carrito, sin cupón, y pulsar FINALIZAR COMPRA. Debe aparecer STRIPE / MODO PRUEBA. Usar solo datos ficticios y tarjetas de prueba documentadas por Stripe: https://docs.stripe.com/testing.
+5. Consultar el resultado en el panel de prueba de Stripe. El regreso a la tienda no verifica el pago ni genera un pedido. Los pedidos de demostración locales siguen siendo independientes.
+
+Pendiente antes de ventas reales: stock y pedidos centralizados, autenticación de administración, validación de webhooks firmados y registro idempotente, límites de solicitudes persistentes, impuestos, políticas legales y verificación comercial por adulto autorizado. No activar cobros reales con este proyecto. No se ha desplegado ni comprobado con Stripe real en este entorno.
